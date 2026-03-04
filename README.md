@@ -2,6 +2,10 @@
 
 A modern task manager built with **React 19**, **TypeScript**, and **Vite**, leveraging advanced React patterns like `useReducer`, `useState`, and custom hooks. The application provides an intuitive and responsive interface for managing your daily tasks.
 
+## 🌐 Live Demo
+
+👉 **[Check out the demo](https://juanflorez-task-manager.netlify.app/)**
+
 ## ✨ Features
 
 - ✅ **Add tasks** - Create new tasks with a simple input field
